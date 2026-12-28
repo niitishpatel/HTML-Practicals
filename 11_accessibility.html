@@ -1,1 +1,69 @@
-<!doctype html><html lang="en"><head><meta charset="UTF-8"><title>Accessible Page</title><style>.skip{position:absolute;left:-9999px}.skip:focus{left:10px;top:10px}</style></head><body><a class="skip" href="#main">Skip to main content</a><nav aria-label="Main navigation"><a href="#main">Home</a> <a href="#help">Help</a></nav><main id="main"><h1>Accessible Page</h1><form role="search" aria-label="Site search"><label for="search">Search:</label> <input id="search" type="search"><button type="reset" aria-label="Clear search">X</button></form><p id="help">Use the search field to search this page.</p></main></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible Web Page</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+            line-height: 1.6;
+        }
+
+        .skip-link {
+            position: absolute;
+            left: -999px;
+            background: black;
+            color: white;
+            padding: 10px;
+        }
+
+        .skip-link:focus {
+            left: 10px;
+            top: 10px;
+        }
+
+        input, button {
+            padding: 10px;
+            margin: 5px;
+        }
+
+        a:focus, button:focus, input:focus {
+            outline: 3px solid orange;
+        }
+    </style>
+</head>
+<body>
+
+    <a class="skip-link" href="#main">
+        Skip to main content
+    </a>
+
+    <nav aria-label="Main navigation">
+        <a href="#main">Home</a> |
+        <a href="#help">Help</a>
+    </nav>
+
+    <main id="main">
+        <h1>Accessible Page</h1>
+
+        <form role="search" aria-label="Website search">
+            <label for="search">Search:</label>
+            <input type="search" id="search"
+                   aria-label="Enter search keyword">
+
+            <button type="reset" aria-label="Clear search">
+                Clear
+            </button>
+        </form>
+
+        <section id="help">
+            <h2>Help</h2>
+            <p>This page supports keyboard navigation and accessible labels.</p>
+        </section>
+    </main>
+
+</body>
+</html>
